@@ -207,8 +207,8 @@ importers:
         specifier: 5.3.2
         version: 5.3.2
       '@markuplint/astro-parser':
-        specifier: 5.8.0
-        version: 5.8.0(supports-color@10.2.2)
+        specifier: 5.9.0
+        version: 5.9.0(supports-color@10.2.2)
       '@markuplint/ml-config':
         specifier: 5.8.0
         version: 5.8.0(supports-color@10.2.2)
@@ -238,7 +238,7 @@ importers:
         version: 1.33.0
       markuplint:
         specifier: 5.8.0
-        version: 5.8.0(@markuplint/astro-parser@5.8.0(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 5.8.0(@markuplint/astro-parser@5.9.0(supports-color@10.2.2))(supports-color@10.2.2)
       node:
         specifier: runtime:24.24.0
         version: runtime:24.24.0
@@ -909,8 +909,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@markuplint/astro-parser@5.8.0':
-    resolution: {integrity: sha512-ImLBI5U1Iix3uP8tP0NI5QfYrX1U5UltV9KG/AYf8JMNEc34HJhnfYzp2QDfBMndhE3M1sV9zYWX6AoZFqwg3w==}
+  '@markuplint/astro-parser@5.9.0':
+    resolution: {integrity: sha512-4T4Cqkq9ks/X2AkO9SqI6AKaXBGrLB44Gsz8xHUzuZDZR59mETZy0OESmnedSqNmaBFFRHYihUYE2/Pe0Rmj8Q==}
     engines: {node: '>=24'}
 
   '@markuplint/cli-utils@5.3.0':
@@ -958,8 +958,16 @@ packages:
     resolution: {integrity: sha512-NiN8j2f5b0SBTHcJXau5XTmO+74cgsT84gRdw9P7ZjXsqEBB/KfY3GFSBCspWcWR2fSe0zOTDji3L02g71zv5w==}
     engines: {node: '>=24'}
 
+  '@markuplint/ml-spec@5.9.0':
+    resolution: {integrity: sha512-8XLlUDpykMaer3fGPwXR3dwS4+Z1HthUPdxXbMaDQCrVBknSSptx96bKLd/9ebGhLNctKKaqdS8iDTdKXEQAzg==}
+    engines: {node: '>=24'}
+
   '@markuplint/parser-utils@5.8.0':
     resolution: {integrity: sha512-SmAalOIguZHd4L/njICLOp4lnEgB0L5Z425g8VjAmlrv/RDI9AvYjZEwJjCXw+DE4FUsooez1Ab6+U+x+Ghlbg==}
+    engines: {node: '>=24'}
+
+  '@markuplint/parser-utils@5.9.0':
+    resolution: {integrity: sha512-1vegLG/AP4/gESF4ZnfFmATvTiT/kSxB2cHZvnD/9i9Q2m5O6dwIcS+aOeeQznBxK4ILD9cO3UFf802XEM7HYQ==}
     engines: {node: '>=24'}
 
   '@markuplint/rules@5.8.0':
@@ -974,8 +982,16 @@ packages:
     resolution: {integrity: sha512-VDUwE81jXmgbDHzYtn6AtfaGNq/7GeWM2hqBp06ITeprl2fVJllz55BR/wcvdkJyby5bc4TsmtRIOycrT3ZY4g==}
     engines: {node: '>=24'}
 
+  '@markuplint/shared@5.9.0':
+    resolution: {integrity: sha512-c/WypikV5ukE5IyOy8DtfeAV7jDhOU30Yeq3j9i/QMSZe2p+0nb6i1OmbyBGhbMWQoAx//EeY9Kk0zktLZ59uA==}
+    engines: {node: '>=24'}
+
   '@markuplint/types@5.7.0':
     resolution: {integrity: sha512-bw2D/AF3Uzkj/oGCIQZR/Qx+K2n0LNwgQFGz2iF7PvBVohA3KkQm3253auPVWw7H4UQ+eUunrEzl2VsPlenZTg==}
+    engines: {node: '>=24'}
+
+  '@markuplint/types@5.9.0':
+    resolution: {integrity: sha512-3C7JgXt4jfb/nG1HtHnbt0j+hPmTbL3XbpW4S9RU6j3LX3WTFO3x91a2Av3WEbcJckKKxLiiB7OfATQRK90mMg==}
     engines: {node: '>=24'}
 
   '@mdn/browser-compat-data@8.1.12':
@@ -4728,10 +4744,10 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@markuplint/astro-parser@5.8.0(supports-color@10.2.2)':
+  '@markuplint/astro-parser@5.9.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/ml-ast': 5.7.0
-      '@markuplint/parser-utils': 5.8.0(supports-color@10.2.2)
+      '@markuplint/parser-utils': 5.9.0(supports-color@10.2.2)
       astro-eslint-parser: 3.2.0(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
@@ -4828,12 +4844,34 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@markuplint/ml-spec@5.9.0(supports-color@10.2.2)':
+    dependencies:
+      '@markuplint/ml-ast': 5.7.0
+      '@markuplint/shared': 5.9.0
+      '@markuplint/types': 5.9.0(supports-color@10.2.2)
+      is-plain-object: 5.1.0
+      type-fest: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
   '@markuplint/parser-utils@5.8.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/ml-ast': 5.7.0
       '@markuplint/ml-spec': 5.8.0(supports-color@10.2.2)
       '@markuplint/shared': 5.7.0
       '@markuplint/types': 5.7.0(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@10.2.2)
+      espree: 11.2.0
+      type-fest: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
+  '@markuplint/parser-utils@5.9.0(supports-color@10.2.2)':
+    dependencies:
+      '@markuplint/ml-ast': 5.7.0
+      '@markuplint/ml-spec': 5.9.0(supports-color@10.2.2)
+      '@markuplint/shared': 5.9.0
+      '@markuplint/types': 5.9.0(supports-color@10.2.2)
       debug: 4.4.3(supports-color@10.2.2)
       espree: 11.2.0
       type-fest: 6.0.3
@@ -4875,9 +4913,28 @@ snapshots:
     dependencies:
       html-entities: 2.6.0
 
+  '@markuplint/shared@5.9.0':
+    dependencies:
+      html-entities: 2.6.0
+
   '@markuplint/types@5.7.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/shared': 5.7.0
+      '@types/css-tree': 3.2.0
+      '@types/debug': 4.1.13
+      bcp-47: 2.1.2
+      css-tree: 3.2.1
+      debug: 4.4.3(supports-color@10.2.2)
+      language-subtag-registry: 0.4.2
+      leven: 4.1.0
+      type-fest: 6.0.3
+      whatwg-mimetype: 5.0.0
+    transitivePeerDependencies:
+      - supports-color
+
+  '@markuplint/types@5.9.0(supports-color@10.2.2)':
+    dependencies:
+      '@markuplint/shared': 5.9.0
       '@types/css-tree': 3.2.0
       '@types/debug': 4.1.13
       bcp-47: 2.1.2
@@ -6678,7 +6735,7 @@ snapshots:
 
   markdown-table@3.0.4: {}
 
-  markuplint@5.8.0(@markuplint/astro-parser@5.8.0(supports-color@10.2.2))(supports-color@10.2.2):
+  markuplint@5.8.0(@markuplint/astro-parser@5.9.0(supports-color@10.2.2))(supports-color@10.2.2):
     dependencies:
       '@markuplint/cli-utils': 5.3.0
       '@markuplint/file-resolver': 5.8.0(supports-color@10.2.2)
@@ -6700,7 +6757,7 @@ snapshots:
       strip-ansi: 7.2.0
       type-fest: 6.0.3
     optionalDependencies:
-      '@markuplint/astro-parser': 5.8.0(supports-color@10.2.2)
+      '@markuplint/astro-parser': 5.9.0(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
