@@ -231,8 +231,8 @@ importers:
         specifier: 4.29.6
         version: 4.29.6
       budoux:
-        specifier: 0.10.5
-        version: 0.10.5
+        specifier: 0.11.0
+        version: 0.11.0
       lightningcss:
         specifier: 1.33.0
         version: 1.33.0
@@ -1767,8 +1767,8 @@ packages:
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
-  budoux@0.10.5:
-    resolution: {integrity: sha512-OpW3vYMtCd+V90ItkUNhvkF0y/R8wTm2xyg350RK65u5kdkwXht1ZWvX/9iCzhZ1ahIHGtiS+uY50JaTg3W98g==}
+  budoux@0.11.0:
+    resolution: {integrity: sha512-pLQPJgsA+q18LrR04oJVNoWgPAlPiNJnHXniruknsACfs9HtR1PekkfLen59XZfdOtqtWerlAsE2XH5EJ4CTbw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -5794,7 +5794,7 @@ snapshots:
       node-releases: 2.0.69
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
-  budoux@0.10.5:
+  budoux@0.11.0:
     dependencies:
       commander: 15.1.0
       linkedom: 0.18.15
