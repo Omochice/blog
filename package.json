@@ -46,7 +46,7 @@
     "rimraf": "6.1.5",
     "sanitize-html": "2.19.0",
     "sharp": "0.35.6",
-    "sort-package-json": "4.1.0",
+    "sort-package-json": "4.2.0",
     "stylelint": "17.16.0",
     "stylelint-config-astro": "2.0.0",
     "stylelint-config-recess-order": "7.10.2",
