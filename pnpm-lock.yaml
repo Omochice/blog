@@ -210,8 +210,8 @@ importers:
         specifier: 5.11.0
         version: 5.11.0(supports-color@10.2.2)
       '@markuplint/ml-config':
-        specifier: 5.10.0
-        version: 5.10.0(supports-color@10.2.2)
+        specifier: 5.11.0
+        version: 5.11.0(supports-color@10.2.2)
       '@microsoft/eslint-formatter-sarif':
         specifier: 3.1.0
         version: 3.1.0(supports-color@10.2.2)
@@ -1026,6 +1026,10 @@ packages:
     resolution: {integrity: sha512-lPnpS1uvRpbaEjiir2lf1ihzkjFV6oD6KnlvrpT4uq8+LNJGY7lx6+zjRlAzijw+xNvl5VrRVaXAMgBSCUQIug==}
     engines: {node: '>=24'}
 
+  '@markuplint/ml-config@5.11.0':
+    resolution: {integrity: sha512-aJ+k5EgAye/Zt4AsX7bLI7yTU0oiO5mB01ZPJ88g9S7rwhjtLa49vHSlfgCSSqtlqVS+n0NKMjPAcXlyNOOXFg==}
+    engines: {node: '>=24'}
+
   '@markuplint/ml-core@5.10.0':
     resolution: {integrity: sha512-wyE7loOQzo1kA9rnTve6rVRh5NOJqweRisTa2aJUacD2E9420VDNKS2DNHeCcKXoWdr7kqPygpDPV4sYedOyTg==}
     engines: {node: '>=24'}
@@ -1052,6 +1056,10 @@ packages:
 
   '@markuplint/selector@5.10.0':
     resolution: {integrity: sha512-RuPEjAgsVTxU8UK1Jdok4rLb4yGhUasHnXD2AijmDRQuJcwUwKw8gh/GHRlxd6YY2Yx/zhhgicZHf0d8Yh7DiA==}
+    engines: {node: '>=24'}
+
+  '@markuplint/selector@5.11.0':
+    resolution: {integrity: sha512-sLosMaDGiRaOmaut+JmB/jftSIQwJpJ45ycE6ZgcvIoowzHvYzn0X1xDUICwOzpJ9SmYJihzVcDeiQLr0bIQwg==}
     engines: {node: '>=24'}
 
   '@markuplint/shared@5.9.0':
@@ -4977,6 +4985,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@markuplint/ml-config@5.11.0(supports-color@10.2.2)':
+    dependencies:
+      '@markuplint/ml-ast': 5.10.0
+      '@markuplint/ml-spec': 5.11.0(supports-color@10.2.2)
+      '@markuplint/selector': 5.11.0(supports-color@10.2.2)
+      '@markuplint/shared': 5.9.0
+      '@types/mustache': 4.2.6
+      is-plain-object: 5.1.0
+      mustache: 4.2.0
+      type-fest: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
   '@markuplint/ml-core@5.10.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/config-presets': 5.10.0
@@ -5063,6 +5084,17 @@ snapshots:
   '@markuplint/selector@5.10.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/ml-spec': 5.10.0(supports-color@10.2.2)
+      '@markuplint/shared': 5.9.0
+      '@types/debug': 4.1.13
+      debug: 4.4.3(supports-color@10.2.2)
+      postcss-selector-parser: 7.2.1
+      type-fest: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
+  '@markuplint/selector@5.11.0(supports-color@10.2.2)':
+    dependencies:
+      '@markuplint/ml-spec': 5.11.0(supports-color@10.2.2)
       '@markuplint/shared': 5.9.0
       '@types/debug': 4.1.13
       debug: 4.4.3(supports-color@10.2.2)
