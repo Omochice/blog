@@ -35,7 +35,7 @@
     "@takumi-rs/core": "2.23.2",
     "@takumi-rs/helpers": "2.23.2",
     "@types/sanitize-html": "2.16.2",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "browserslist": "4.30.0",
     "budoux": "0.11.0",
     "lightningcss": "1.33.0",
