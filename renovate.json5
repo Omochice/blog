@@ -9,5 +9,10 @@
       matchDepNames: ["aquaproj/aqua-registry"],
       extends: ["schedule:weekly"],
     },
+    {
+      // stylelint-config-standard 41 requires stylelint 18
+      groupName: "stylelint",
+      matchPackageNames: ["stylelint", "stylelint-config-standard"],
+    },
   ],
 }
