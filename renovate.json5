@@ -9,5 +9,15 @@
       matchDepNames: ["aquaproj/aqua-registry"],
       extends: ["schedule:weekly"],
     },
+    {
+      // 5.10.0 and later hang on attributes that contain `import.meta`
+      matchPackageNames: ["@markuplint/astro-parser"],
+      allowedVersions: "<5.10.0",
+    },
+    {
+      // stylelint-config-standard 41 requires stylelint 18
+      groupName: "stylelint",
+      matchPackageNames: ["stylelint", "stylelint-config-standard"],
+    },
   ],
 }
