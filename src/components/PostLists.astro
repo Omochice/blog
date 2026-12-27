@@ -12,6 +12,7 @@ const posts = (await getPosts())
   .filter((post) => post.data.type !== "poem")
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, Astro.props.size);
+const baseUrl = import.meta.env.BASE_URL;
 ---
 
 <ul>
@@ -20,7 +21,7 @@ const posts = (await getPosts())
       <li>
         <a
           class="link-to-post"
-          href={joinURL(import.meta.env.BASE_URL, "posts", post.id)}
+          href={joinURL(baseUrl, "posts", post.id)}
         >
           <h2
             class="title"

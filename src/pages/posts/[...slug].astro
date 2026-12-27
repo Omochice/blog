@@ -16,12 +16,13 @@ type Props = CollectionEntry<"post">;
 
 const post = Astro.props;
 const { Content } = await render(post);
+const baseUrl = import.meta.env.BASE_URL;
 ---
 
 <BlogPost
   {...post.data}
   slug={`transition-${post.id}`}
-  image={joinURL(import.meta.env.BASE_URL, "og", `${post.id}.png`)}
+  image={joinURL(baseUrl, "og", `${post.id}.png`)}
 >
   <Content />
   {
