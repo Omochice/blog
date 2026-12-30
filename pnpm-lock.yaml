@@ -201,8 +201,8 @@ importers:
         specifier: 2.6.12
         version: 2.6.12
       '@fontsource/jetbrains-mono':
-        specifier: 6.0.0
-        version: 6.0.0
+        specifier: 6.0.1
+        version: 6.0.1
       '@fontsource/noto-sans-jp':
         specifier: 6.0.0
         version: 6.0.0
@@ -794,8 +794,8 @@ packages:
     resolution: {integrity: sha512-d9zaMRSTIKDLhctzH12MtXvJKSSUhaHcjV+2Z+GK+EEY7XKpP5yR4x+N3TAcHTcu963nIr+TMcCb4DBCYX1z6Q==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
 
-  '@fontsource/jetbrains-mono@6.0.0':
-    resolution: {integrity: sha512-S4DbTHiYD4Vt6i84EbC9TJPpk2WdanSxkNYrMvNhV0HW/mR3MWftWpsMNe2/7zwutbDrcsRuOfsl5ZSgnE/Olw==}
+  '@fontsource/jetbrains-mono@6.0.1':
+    resolution: {integrity: sha512-MDLianKJH5ftjBiobI6ZkzSiAbdjudgtSSw2EcNQcktx0mAYdhfcVa1fQIE91Fd0Ii9BU7kYCO1LlPbAZr6PKQ==}
 
   '@fontsource/noto-sans-jp@6.0.0':
     resolution: {integrity: sha512-lBzmqE1RtFobYYG/YBDA7EdVw77bY704uz20iy0jDpwG75/dllVHIyAcVgd/Tafgcvnz9nRlfAnhSj0AtQBnkA==}
@@ -4516,7 +4516,7 @@ snapshots:
 
   '@eslint/js@8.57.1': {}
 
-  '@fontsource/jetbrains-mono@6.0.0': {}
+  '@fontsource/jetbrains-mono@6.0.1': {}
 
   '@fontsource/noto-sans-jp@6.0.0': {}
 
