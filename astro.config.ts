@@ -1,4 +1,3 @@
-import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
 import { defineConfig } from "astro/config";
 import browserslist from "browserslist";
@@ -10,7 +9,7 @@ import rehypeSlug from "rehype-slug";
 export default defineConfig({
   site: "https://Omochice.github.io/blog",
   base: "/blog",
-  integrations: [mdx(), sitemap()],
+  integrations: [sitemap()],
   vite: {
     css: {
       transformer: "lightningcss",

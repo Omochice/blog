@@ -116,7 +116,6 @@ updatedDate: 2025-01-02 # optional
 - Astro for static site generation
 - Vitest for testing (only one test file currently)
 - Multiple linters: Biome, Prettier, Stylelint, Markuplint
-- MDX integration for enhanced markdown posts
 - BudouX for Japanese text line breaking
 - Rehype plugins for heading links and slugs
 
