@@ -114,12 +114,8 @@
       in
       {
         # keep-sorted start block=yes
-        checks = {
-          # keep-sorted start
-          formatting = treefmt.config.build.check self;
-          pre-commit = pre-commit-check;
-          # keep-sorted end
-        };
+        checks.formatting = treefmt.config.build.check self;
+        checks.pre-commit = pre-commit-check;
         devShells = pkgs.lib.pipe devPackages [
           (pkgs.lib.attrsets.mapAttrs (
             name: packages:
