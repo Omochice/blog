@@ -28,6 +28,7 @@ jobs:
               - ".github/workflows/*.yaml"
               - "flake.nix"
               - "flake.lock"
+              - "renovate.json5"
   check-actions:
     needs: path-filter
     if: needs.path-filter.outputs.actions == 'true'
