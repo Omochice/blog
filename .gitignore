@@ -147,3 +147,7 @@ vite.config.ts.timestamp-*
 
 # zk-org/zk
 .zk/notebook.db
+
+# git-hooks.nix
+.pre-commit-config.yaml
+.direnv

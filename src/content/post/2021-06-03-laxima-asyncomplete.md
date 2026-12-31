@@ -48,9 +48,9 @@ let g:asyncomplete_auto_popup = 1
 ## 調べた内容
 
 - 何がトリガになっているか
-  - `<CR>` にバインドされているものは `lexima` と `asyncomplete` だけ
+    - `<CR>` にバインドされているものは `lexima` と `asyncomplete` だけ
 - どのような状況で起こるのか
-  - `dein.toml` の `hook_add` に `echo` を仕込んで読み込み順序を確認した
+    - `dein.toml` の `hook_add` に `echo` を仕込んで読み込み順序を確認した
 
 これらをやったところ、どうやら `asyncomplete -> lexima` の順に読み込むと補完のバインドがおかしくなることがわかった。
 また、`lexima` の issue を見ると、[同様の issue](https://github.com/cohama/lexima.vim/issues/104)があった。

@@ -44,22 +44,19 @@ fi
 
 を 10000 回書き連ねた物。
 
-
 ```bash
 [[ -d /tmp ]] && true
 ```
 
 を 10000 回書き連ねた物。
 
-
 計測は以下のコマンドで実行する。
 
 ```console
-$ hyperfine --warmup 3 "bash ./sample.bash" "bash ./sample2.bash"
+hyperfine --warmup 3 "bash ./sample.bash" "bash ./sample2.bash"
 ```
 
 それぞれ `sample.bash` が `if`、`sample2.bash` が `&&` のものとなっている。
-
 
 結果は以下の通り。
 

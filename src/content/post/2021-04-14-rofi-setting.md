@@ -45,7 +45,7 @@ theme のインストールをすると `~/.config/rofi/config.rasi` が作成�
 colorful の `style_3` を選んだのでとりあえず `j` と `k` の移動をつける。
 デフォルトで使ってるバインディングを消さないとエラーになるので `rofi -show keys` で確認しながら設定した。
 
-```
+```text
   /* enable vim j/k  */
   kb-row-up:     "Up,Control+p,Shift+Tab,Control+k";
   kb-row-down:   "Down,Control+n,Control+j";

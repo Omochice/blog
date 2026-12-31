@@ -10,7 +10,6 @@ TeX のアウトラインを出すプラグインを作るときに自分でロ�
 
 Zenn のスクラップは[ここ](https://zenn.dev/omochice/scraps/0f24249a336b20)
 
-
 表示させるメッセージは以下とする。
 
 各行は `メッセージ:行番号` とする。
@@ -35,7 +34,6 @@ let messages = [
 
 `messagesに` ファイル名を付け足す。
 
-
 ```vim
 call map(messages, {_,v -> expand('%') .. ':' .. v})
 ```
@@ -55,4 +53,3 @@ let &errorformat = '%f:%m:%l'
 lgetexpr messages | vertical botright lopen
 let &errorformat = save_eft
 ```
-

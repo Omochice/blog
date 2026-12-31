@@ -8,7 +8,7 @@ type: tech
 
 あとから見返すとなんとないことだが詰ったのでメモを残す。
 
-## TL;DR:
+## TL;DR
 
 - `npm publish`をgithub actionからするには`.npmrc`の設定が必要
 - setup-nodeが勝手にやるのでそれを使うのがよい
@@ -40,7 +40,6 @@ workflowは以下のような感じ。
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 ```
-
 
 ```console
 $ pnpm publish --provenance --access=public

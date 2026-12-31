@@ -17,7 +17,7 @@ OS は[https://www.raspberrypi.org/software/operating-systems/](https://www.rasp
 ハッシュ値の確認は次のコマンドで行う。
 
 ```console
-$ sha256sum <ダウンロードしたzipファイル>
+sha256sum <ダウンロードしたzipファイル>
 ```
 
 解凍した `.img` ファイルではなく zip にハッシュ関数を当てる。
@@ -33,7 +33,7 @@ ID と PASS は初期で `ID: pi, PASS: raspberry` になっている。
 ### キーボード配列の設定
 
 ```console
-$ sudo raspi-config
+sudo raspi-config
 ```
 
 ある程度の設定はこれでできる。
@@ -47,7 +47,7 @@ $ sudo raspi-config
 `/etc/wpa_supplicant/wpa_supplicant.conf` 以下を追記する。
 （パスは面倒なので bash の tab 補完を使うと楽）
 
-```
+```text
 network={
     ssid="<SSID>"
     psk="<key>"
@@ -67,7 +67,7 @@ network={
 
 `/etc/dhcpcd.conf` に追記する。
 
-```
+```text
 interface wlan0
 static ip_address=<ip address>/<subnet mask>
 static routers=<router address>
@@ -81,18 +81,18 @@ DNS は google の 8.8.8.8 とかでいい。
 元の `pi` を `pi` でログインした状態で変更することはできないので、変更するためのユーザを作る。
 
 ```console
-$ sudo usermod -M tmp
-$ sudo gpasswd -a tmp sudo
-$ sudo passwd tmp
+sudo usermod -M tmp
+sudo gpasswd -a tmp sudo
+sudo passwd tmp
 ```
 
 作った `tmp` ユーザでログインして `pi` を変更する。
 (パスワードは `sudo passwd tmp` で設定する)
 
 ```console
-$ sudo usermod -l <username> pi
-$ sudo sudo usermod -d /home/<username> -m <username>
-$ sudo groupmod -n <usrname> pi
+sudo usermod -l <username> pi
+sudo sudo usermod -d /home/<username> -m <username>
+sudo groupmod -n <usrname> pi
 ```
 
 新しいユーザでログインし、`tmp` ユーザを消す。
@@ -109,7 +109,7 @@ sudo passwd <username>
 個人的にあの >大いなる力~ が好きじゃないので出ないようにする。
 `/etc/sudoers` に以下を追記する。
 
-```
+```text
 Default    lecture=never
 ```
 

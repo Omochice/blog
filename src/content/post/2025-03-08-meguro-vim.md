@@ -216,14 +216,14 @@ vimhelp.ts        |     100 |      100 |     100 |     100 |
 ```
 
 - dockerで`node:22`つかってテストするとおちないので多分macだけ
-  - `/var`だし多分そう
-  - `/var/folders/v_/`みたいに`_`が含まれるパスが入ると内部でやってる`/`を`__`で`v___`になる
-    - `__`を`/`にするときに`v___`が`v/_`になってしまう
+    - `/var`だし多分そう
+    - `/var/folders/v_/`みたいに`_`が含まれるパスが入ると内部でやってる`/`を`__`で`v___`になる
+        - `__`を`/`にするときに`v___`が`v/_`になってしまう
 
 #### 依存を上げるとテストが落ちる
 
 - node22.0.0だとおちてしまう
-  - テストだしmochaあたり?
+    - テストだしmochaあたり?
 
 ```console
 > vimhelp@4.1.0 test /Users/omochice/ghq/github.com/Omochice/node-vimhelp
@@ -250,9 +250,9 @@ All files |       0 |        0 |       0 |       0 |
 
 - masterであれば22.0.0で通る
 - 関連しそうなissue
-  - https://github.com/mochajs/mocha/issues/4900
+    - <https://github.com/mochajs/mocha/issues/4900>
 - 個別に上げてみるとchaiをv5にすると落ちる
-  - typescriptとかmochaを上げるだけなら落ちない
+    - typescriptとかmochaを上げるだけなら落ちない
 
 元々使ってるchaiは以下の通り(lockから引用)
 
@@ -274,17 +274,17 @@ chaiのv5でesmに移行してるらしいので、これが影響ありそう�
 - 22.11.0: NG
 - 22.12.0: OK
 
-https://nodejs.org/en/blog/release/v22.12.0#requireesm-is-now-enabled-by-default で`require(esm)`ができるようになってる。
+<https://nodejs.org/en/blog/release/v22.12.0#requireesm-is-now-enabled-by-default> で`require(esm)`ができるようになってる。
 
 ここでmochaを読むと内部で`require`してるやつがある。
 
-https://github.com/mochajs/mocha/blob/b720ec1b3ca630a90f80311da391b2a0cdfead4e/lib/nodejs/esm-utils.js#L53
+<https://github.com/mochajs/mocha/blob/b720ec1b3ca630a90f80311da391b2a0cdfead4e/lib/nodejs/esm-utils.js#L53>
 
 これが根本の原因のようだが、じゃあどうすれば？
 
-https://github.com/chaijs/chai/discussions/1575
+<https://github.com/chaijs/chai/discussions/1575>
 
-https://gist.github.com/43081j/78ce1392abb5043b02a29355006880a5 のgistだと動くが、警告がでる。
+<https://gist.github.com/43081j/78ce1392abb5043b02a29355006880a5> のgistだと動くが、警告がでる。
 
 ```console
 (node:13092) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
@@ -295,4 +295,3 @@ https://gist.github.com/43081j/78ce1392abb5043b02a29355006880a5 のgistだと動
 ```
 
 ひっぺがしてvitestとかにするほうが楽そう。
-

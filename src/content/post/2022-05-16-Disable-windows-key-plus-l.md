@@ -14,7 +14,6 @@ i3-wmを使っているが、Windowsを使わざるを得なくなったとき�
 
 `HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System`に`DisableLockWorkstation: 1`なDWORD(32bit)をセットする
 
-
 ## うまくいかなったわけ
 
 *HKEY_CURRENT_USER*ではなく*HKEY_CURRENT_MACHINE*に追加していた。

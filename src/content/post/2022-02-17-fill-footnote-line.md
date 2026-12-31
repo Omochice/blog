@@ -64,4 +64,3 @@ latex で二段組をしたときの脚注の罫線を横に伸ばしたかっ�
 ![iikanji-footnote](https://i.gyazo.com/8f560757f189a354c0cf48c3929bb8a1.png)
 
 `\hrule` はその環境の横幅にデフォルト値が設定されるようだ。[https://tex.stackexchange.com/questions/269885/what-is-the-default-length-of-hrule]。
-

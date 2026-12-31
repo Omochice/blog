@@ -15,7 +15,7 @@ wezterm というのが流行っているらしい。
 ## インストール
 
 ```console
-$ paru -S wezterm-nightly-bin
+paru -S wezterm-nightly-bin
 ```
 
 rust で書かれているようなので直接 `cargo build` してもいいかもしれない。
@@ -129,7 +129,6 @@ return merge(
 
 - IME 入力中の文字が見える
     alacritty だと IME のポップアップが荒ぶったりするのでありがたい
-
 - emoji がきれいになるものがある
 - sixel が通る
     `img2sixel sample.png` で画像が見れる。

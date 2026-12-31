@@ -2,13 +2,9 @@
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
   extends: [
     "github>Omochice/personal-renovate-config#v3.1.0",
-    "github>aquaproj/aqua-renovate-config#2.16.0",
+    "github>Omochice/personal-renovate-config:nix#v3.1.0",
   ],
   packageRules: [
-    {
-      matchDepNames: ["aquaproj/aqua-registry"],
-      extends: ["schedule:weekly"],
-    },
     {
       // stylelint-config-standard 41 requires stylelint 18
       groupName: "stylelint",

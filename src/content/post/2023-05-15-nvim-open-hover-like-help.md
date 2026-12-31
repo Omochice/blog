@@ -22,7 +22,6 @@ vim-lspだと現在のバッファに有効なサーバーでその機能が有�
 
 以下を適用すれば`textDocument/hover`が通常の`:help`と同じ感じに上部に開く。
 
-
 ```lua
 local help_bufnr = nil
 
@@ -69,7 +68,6 @@ vim.lsp.handlers["textDocument/hover"] = vim.lsp.with(
 ```
 
 hover用のバッファは使いまわすようにしたので`help_bufnr`で保存するようにした。
-
 
 `vim.cmd(string.format("leftabove sbuffer %d", help_bufnr))`があまりきれいじゃないのでarrayを渡して実行するような感じにしたいけどluaのnvimよくわからんね。
 

@@ -30,7 +30,7 @@ $$
 $\sigma_b^2$は、それぞれのクラスの中での画素の数、画素値の平均、分散をそれぞれ$\omega_i, m_i, \sigma_i^2$とすると次のように表せる。
 
 $$
-\sigma_b^2 = \frac{\omega_1  \omega_2(m_2 - m_{total})^2}{(\omega_1 + \omega_2)^2}
+\sigma_b^2 = \frac{\omega_1 \omega_2(m_2 - m_{total})^2}{(\omega_1 + \omega_2)^2}
 $$
 
 $\omega_1+\omega2$は全体の画素数で一定なので算出するのは分子側だけでよい。

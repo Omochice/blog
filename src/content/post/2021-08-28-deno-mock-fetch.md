@@ -29,8 +29,6 @@ window.fetch = async(): Promise<Response> => {
 `body` については json を返す mock ならそれっぽい文字列を入れてやればよい。
 異常系のテストなら `null` でもよい。
 
-
-### 参考
+## 参考
 
 - [Response | Deno Deploy Docs](https://deno.com/deploy/docs/runtime-response)
-

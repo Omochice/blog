@@ -55,10 +55,10 @@ github_repository.here: Creating...
 
 `import`しないとだめらしい。
 
-https://registry.terraform.io/providers/integrations/github/latest/docs/resources/organization_security_manager#import
+<https://registry.terraform.io/providers/integrations/github/latest/docs/resources/organization_security_manager#import>
 
 ```console
-$ nix run nixpkgs#opentofu import github_repository.here ddu-source-gitlab
+nix run nixpkgs#opentofu import github_repository.here ddu-source-gitlab
 ```
 
 これでplanしたときに差分がちゃんとでるようになった。
@@ -70,7 +70,6 @@ $ nix run nixpkgs#opentofu import github_repository.here ddu-source-gitlab
 複数のrepositoryに一々設定するのが面倒なのでなんとかしたい。
 
 以下のように書けば実現できそう
-
 
 ```terraform
 resource "github_repository_ruleset" "sample" {
@@ -108,7 +107,7 @@ resource "github_repository_ruleset" "sample" {
 
 ref:
 
-- https://github.com/integrations/terraform-provider-github/issues/2583
-- https://github.com/integrations/terraform-provider-github/issues/2624
+- <https://github.com/integrations/terraform-provider-github/issues/2583>
+- <https://github.com/integrations/terraform-provider-github/issues/2624>
 
 結局手でやる部分があるなら移行する意義は薄そう。

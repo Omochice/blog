@@ -10,7 +10,7 @@ type: tech
 
 更新点をまとめておく。
 
-- ### 読み込むモジュールが変わった
+- ## 読み込むモジュールが変わった
 
 ```diff
 - import { main } from "https://deno.land/x/denops_std@v0.8/mod.ts";

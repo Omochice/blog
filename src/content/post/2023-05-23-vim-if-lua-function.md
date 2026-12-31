@@ -6,9 +6,7 @@ excerpt: ""
 type: tech
 ---
 
-
 vimでlightlineの設定を書きたくてdictにfuncrefを入れたい。
-
 
 ```lua
 vim.g.lightline = {
@@ -20,7 +18,6 @@ vim.g.lightline = {
 
 みたいなコードを書いた時に、vimだと`Couldn't convert lua value`と怒られてしまう。
 
-
 変数にluaの`function`を入れれないのかと言われればそうでもない。
 
 ```lua
@@ -28,7 +25,6 @@ vim.g.Sample = function() return 42 end
 ```
 
 みたいなコードは通ってくれる。（`funcref`の代入の制約で変数名の先頭は大文字になるが）
-
 
 エラー文自体は[if_lua.c#L1861](https://github.com/vim/vim/blob/50809a45ebde327cb6fdcc727d7466e926aed713/src/if_lua.c#L1861)にある。
 

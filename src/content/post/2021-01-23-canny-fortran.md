@@ -6,7 +6,7 @@ excerpt: ""
 type: tech
 ---
 
-# canny edge detection
+## canny edge detection
 
 1. gaussian filter でノイズ除去
 1. sobel filter でエッジを検出
@@ -39,7 +39,7 @@ end if
 逆にすると変な感じになったのでこれでいいんだと思う。
 `atan2` がそもそもにエッジの法線ではないのか？
 
-## しきい値
+### しきい値
 
 ヒステリシスしきい値とかいうらしい
 `low_threshold` と `high_threshold` を作っておいて `low` より低いのはエッジじゃない、`high` より高いのはエッジとする。
