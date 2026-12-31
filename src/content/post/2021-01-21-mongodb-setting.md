@@ -6,7 +6,7 @@ excerpt: ""
 type: tech
 ---
 
-# mongo db
+## mongo db
 
 RDB とは違い NoSQL である(詳しいのは他の人のがわかりやすい)
 
@@ -24,7 +24,7 @@ $ yay -S mongodb
 -> mongodb-bin
 ```
 
-## 入れたあとのエラーへの対処
+### 入れたあとのエラーへの対処
 
 インストール後、`mongo` を実行するとエラーがでた。
 
@@ -63,12 +63,12 @@ ExecStart=/usr/bin/numactl --interleave=all mongod --quiet --config /etc/mongodb
 
 > `systemctl` のサービス名は `<service名>` でもいいし `<service名>.service` でもいいらしい
 
-## mongoDB を触る
+### mongoDB を触る
 
 `mongo` でローカルのサーバと接続できる
 RDB じゃないので色々用語が違うが。
 
-```
+```text
 root
 └── DB
     └── Collection
@@ -77,7 +77,7 @@ root
 {field:value}
 ```
 
-### 管理者ユーザを作る
+#### 管理者ユーザを作る
 
 なにもしないとセキュリティがアレなので作る。
 
@@ -116,7 +116,7 @@ $ mongo
 認証ありで mongodb を起動。
 
 ```console
-$ mongo -u admin -authenticationDatabase admin
+mongo -u admin -authenticationDatabase admin
 ```
 
 ~~connection refused で詰まってたけど reboot したらうまくいった。多分プロセスがうまく start してなかったんだと思う~~

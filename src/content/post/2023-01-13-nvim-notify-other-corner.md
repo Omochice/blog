@@ -8,11 +8,9 @@ type: tech
 
 noice.nvim を導入したが、LS の警告等が右上に出てしまい、コーディングしている領域と被って見づらい。
 
-
 issue を調べてみると position を直には指定できないが notify の表示ロジックを差し替えることで対応できるらしい。
 
-
-ref: https://github.com/rcarriga/nvim-notify/issues/99
+ref: <https://github.com/rcarriga/nvim-notify/issues/99>
 
 以下で右下になる。
 

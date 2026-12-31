@@ -38,13 +38,13 @@ program. The purpose of this Exception is to allow compilation of
 non-GPL (including proprietary) programs to use, in this way, the
 header files and runtime libraries covered by this Exception.
 
-https://gcc.gnu.org/onlinedocs/libstdc++/manual/license.html
+<https://gcc.gnu.org/onlinedocs/libstdc++/manual/license.html>
 
 typescriptはただのapache2だったのでgccのような文言はなかった。
 
 (単純に見つけられてないだけで、どこかにあるのかもしれないが)
 
-https://github.com/microsoft/TypeScript/blob/739d729ecce60771c23723aad932ab35a34df82d/LICENSE.txt#L1
+<https://github.com/microsoft/TypeScript/blob/739d729ecce60771c23723aad932ab35a34df82d/LICENSE.txt#L1>
 
 > なんらかのツールを使用して生成されたものがその変換ツールのライセンスに影響を受ける
 

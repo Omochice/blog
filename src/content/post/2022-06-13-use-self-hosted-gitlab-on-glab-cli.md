@@ -10,11 +10,10 @@ github-cliと同じように使えるツールに[glab-cli](https://github.com/p
 
 デフォルトでは`gitlab.com`に対して操作をするようになっているが、これをself-hostしているgitlabを見るように変更したい。
 
-
 ## 方法
 
 ```sh
-$ GITLAB_HOST=<Self-hosted-uri> glab cmd...
+GITLAB_HOST=<Self-hosted-uri> glab cmd...
 ```
 
 環境変数で設定してやればよい。
@@ -24,7 +23,6 @@ $ GITLAB_HOST=<Self-hosted-uri> glab cmd...
 `$XDG_CONFIG_DIR/glab-cli/config.yml`を変更する。
 
 `hosts:`の中にある`gitlab.com`の記述をコメントアウトしてself-hostedのみにしたが、反映されなかった。
-
 
 ### 参考
 

@@ -6,13 +6,13 @@ excerpt: ""
 type: tech
 ---
 
-# first post
+## first post
 
 技術ブログというものをしてみんとて、乱筆をとってみる。
 
 なんだか `/_post/` 以下のもともとのデモファイルを消すと js がうまく動かないみたいなのでとりあえず残しておく。
 
-## TODO
+### TODO
 
 - mongoDB の学習
 - Azure の学習

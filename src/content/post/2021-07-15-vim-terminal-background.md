@@ -49,7 +49,6 @@ augroup END
 
 `guibg=white` だと白くなるから `black!=NONE` ではと思っている。
 
-
 neovim だと背景透過はするが、色設定が独自っぽいのでそれも面倒。
 
 某.jp で聞いた感じだとターミナルアプリとの相性もあるらしいが、alacritty と xfce4-terminal でこの現象が起こるので相性問題では無いような気がする。

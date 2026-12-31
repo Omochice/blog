@@ -6,7 +6,7 @@ Always reference these instructions first and fallback to search or bash command
 
 ## Working Effectively
 
-### Bootstrap, build, and test the repository:
+### Bootstrap, build, and test the repository
 
 - Install pnpm globally: `npm install -g pnpm@latest`
 - Install dependencies: `pnpm install` -- takes 33 seconds. NEVER CANCEL. Set timeout to 60+ seconds.
@@ -14,14 +14,14 @@ Always reference these instructions first and fallback to search or bash command
 - Build the site: `pnpm run build` -- takes 5 seconds. NEVER CANCEL. Set timeout to 30+ seconds.
 - Run tests: `pnpm run test` -- takes 1 second. Set timeout to 30+ seconds.
 
-### Development workflow:
+### Development workflow
 
-- Start development server: `pnpm run dev` -- starts on http://localhost:4321/blog
-- Start preview server: `pnpm run preview` -- serves built static files on http://localhost:4321/blog
+- Start development server: `pnpm run dev` -- starts on <http://localhost:4321/blog>
+- Start preview server: `pnpm run preview` -- serves built static files on <http://localhost:4321/blog>
 - Format code: `pnpm run fmt` -- takes 5 seconds.
 - Alternative dev command: `pnpm run start` (alias for dev)
 
-### Content management:
+### Content management
 
 - Blog posts are in `src/content/post/` as Markdown files
 - Uses zk (zettelkasten) for note management - config in `.zk/config.toml`
@@ -31,7 +31,7 @@ Always reference these instructions first and fallback to search or bash command
 ## Validation
 
 - ALWAYS run through the complete build and test cycle after making changes: `pnpm install && pnpm run check && pnpm run build && npx vitest run`
-- ALWAYS manually validate the blog loads correctly by starting dev server and navigating to http://localhost:4321/blog
+- ALWAYS manually validate the blog loads correctly by starting dev server and navigating to <http://localhost:4321/blog>
 - ALWAYS test both homepage and individual blog post navigation to ensure routing works
 - Run `pnpm run clean && pnpm run fmt` before committing to ensure code formatting
 - The site is in Japanese - ensure any changes preserve Japanese text rendering and BudouX text wrapping
@@ -40,14 +40,14 @@ Always reference these instructions first and fallback to search or bash command
 
 - Always run the complete check suite before committing: `pnpm run check`
 - GitHub Actions CI runs with 30-minute timeouts for build and check jobs
-- Site auto-deploys to GitHub Pages at https://Omochice.github.io/blog on main branch pushes
+- Site auto-deploys to GitHub Pages at <https://Omochice.github.io/blog> on main branch pushes
 - Requires all linting to pass: astro check, prettier, biome, markuplint, stylelint
 
 ## Common Tasks
 
 ### Repository structure
 
-```
+```text
 src/
 ├── content/
 │   ├── config.ts          # Astro content collections schema
@@ -66,7 +66,7 @@ package.json              # Dependencies and scripts
 
 ### Key configuration files
 
-- `astro.config.ts`: Site URL (https://Omochice.github.io/blog), base path (/blog), integrations
+- `astro.config.ts`: Site URL (<https://Omochice.github.io/blog>), base path (/blog), integrations
 - `tsconfig.json`: Extends astro/tsconfigs/strictest with strict null checks
 - `biome.json`: JavaScript/TypeScript linting and formatting
 - `markuplint.config.ts`: HTML validation for .astro files

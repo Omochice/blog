@@ -11,8 +11,8 @@ type: tech
 以下を実行する。
 
 ```console
-$ brew remove bazel
-$ brew install bazelisk
+brew remove bazel
+brew install bazelisk
 ```
 
 ## 経緯
@@ -55,8 +55,8 @@ bazel公式のページを見てみるとbazelのインストールの方法は�
 Recommendedなので`Bazelisk`経由で入れてみる。
 
 ```console
-$ brew remove bazel
-$ brew install bazelisk
+brew remove bazel
+brew install bazelisk
 ```
 
 この状態で`bazel --version`をしてみる。

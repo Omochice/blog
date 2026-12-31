@@ -52,8 +52,6 @@ if __name__ == "__main__":
     fig.savefig("sample.png", bbox_inches="tight", pad_inches=0.05)
 ```
 
-
 これで次のような画像が生成される。(`random.randint`してるので出てくる画像は非決定的。)
-
 
 ![generated_image](https://i.gyazo.com/a6c617dfa6a3b628fe8c6ec75c2e904c.png)

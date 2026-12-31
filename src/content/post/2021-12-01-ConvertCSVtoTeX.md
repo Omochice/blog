@@ -40,8 +40,7 @@ a,b
 - vim における `"` と `'` の取り扱いの違い
 - 正規表現でエスケープする文字の取り扱い
 
-
-##  vimにおける `"` と `'` の取り扱いの違い
+## vimにおける `"` と `'` の取り扱いの違い
 
 vim では `"` でコメントアウトができる。
 例えばこんな感じ。
@@ -76,7 +75,6 @@ let g:splited = split(g:sample_string, "\\s*,\\s*") " -> ['hogehoge', 'hogehoge'
 そのため、`one . two.three . fo ur` を `['one', 'two', 'three', 'fo ur']` に分割したいとき、ユーザからくる `.` をエスケープする必要がある。
 
 `need_escape?(char)` みたいな関数があればいいのだが、調べた感じ無かったので作った。
-
 
 ```vim
 function! s:need_escape(char) abort
