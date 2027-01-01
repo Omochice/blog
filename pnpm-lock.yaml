@@ -225,8 +225,8 @@ importers:
         specifier: 2.16.2
         version: 2.16.2
       astro:
-        specifier: 7.5.3
-        version: 7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@7.2.0))(@types/node@26.6.12)(@typescript-eslint/types@8.79.0)(yaml@2.9.1)
+        specifier: 7.5.4
+        version: 7.5.4(@astrojs/markdown-remark@7.4.0(supports-color@7.2.0))(@types/node@26.6.12)(@typescript-eslint/types@8.79.0)(yaml@2.9.1)
       browserslist:
         specifier: 4.30.0
         version: 4.30.0
@@ -1699,8 +1699,8 @@ packages:
     resolution: {integrity: sha512-WavQUarfgwSbpCq4xsdcIBdX5KArfI2d6DD8EIloJIMthnB1508iNpx4C77EhUyMd03LpEt8HAPzwF/cG0V39g==}
     engines: {node: ^22.22.3 || ^24.16.0 || >=26.3.0}
 
-  astro@7.5.3:
-    resolution: {integrity: sha512-R1V4+xE3ktJz8q1Tq8237oboYMC28Fh38t0pUx/A7NycT7e+GiAqh77aKHD2NzmG89UqgXYXbAz/cN0JSsraaA==}
+  astro@7.5.4:
+    resolution: {integrity: sha512-q+je61ewsDfRQDfDWuK2SUetcvRPvmu93o8w89wuk7NePVxePsj9bthwViUsTmeLIdJ3rtBiPu8sAPdx/fGdaw==}
     engines: {node: '>=22.23.4', npm: '>=9.6.5', pnpm: '>=7.1.0'}
     hasBin: true
     peerDependencies:
@@ -5493,7 +5493,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  astro@7.5.3(@astrojs/markdown-remark@7.4.0(supports-color@7.2.0))(@types/node@26.6.12)(@typescript-eslint/types@8.79.0)(yaml@2.9.1):
+  astro@7.5.4(@astrojs/markdown-remark@7.4.0(supports-color@7.2.0))(@types/node@26.6.12)(@typescript-eslint/types@8.79.0)(yaml@2.9.1):
     dependencies:
       '@astrojs/compiler-rs': 0.6.0(@typescript-eslint/types@8.79.0)
       '@astrojs/internal-helpers': 0.14.1
